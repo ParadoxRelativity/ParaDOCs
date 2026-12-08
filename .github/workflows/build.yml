@@ -163,7 +163,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-26 # Apple silicon; builds both arm64 and x64. macos-14 was retired.
+          - os: macos-15 # Apple silicon; builds both arm64 and x64. macos-14 was retired; macos-26 arm64 has had no capacity.
             platform: macOS
             flag: --mac
           - os: windows-latest
